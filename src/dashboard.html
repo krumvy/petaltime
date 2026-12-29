@@ -390,7 +390,7 @@
 <body>
 <div class="lamp" id="lamp" aria-hidden="true"></div>
 <header><div class="wrap">
-  <h1><a href="https://github.com/fugaiii/petaltime" target="_blank" rel="noopener" title="Petaltime on GitHub">Petaltime</a></h1>
+  <h1><a href="https://github.com/krumvy/petaltime" target="_blank" rel="noopener" title="Petaltime on GitHub">Petaltime</a></h1>
   <div id="nav" class="choice" role="group" aria-label="Which days to show">
     <button data-r="today">Today</button>
     <button data-r="yesterday">Yesterday</button>
@@ -504,7 +504,7 @@
   <h3>Not counted</h3><ul class="chips" id="appHidden"></ul>
   <div id="appShownBox"><h3>Parts of the system counted as apps</h3><ul class="chips" id="appShown"></ul></div>
   <p class="note">Parts of the system, like panels, launchers and lock screens, aren't counted as apps
-    unless you choose to count one. <a href="https://github.com/fugaiii/petaltime/blob/main/src/system-apps.conf" target="_blank" rel="noopener">See the list</a>.
+    unless you choose to count one. <a href="https://github.com/krumvy/petaltime/blob/main/src/system-apps.conf" target="_blank" rel="noopener">See the list</a>.
     Everything here is saved in apps.conf.</p>
   <div class="row end"><button class="btn" data-settings>Back to settings</button><button class="btn add" data-close>Done</button></div>
 </dialog>
@@ -941,7 +941,7 @@ function keepOpen(menu) {   // opened again while it was closing
 }
 
 // ---- browser extension: which one, and how to add it
-const ext = $("ext"), HELP = "https://github.com/fugaiii/petaltime#add-the-browser-extension";
+const ext = $("ext"), HELP = "https://github.com/krumvy/petaltime#add-the-browser-extension";
 const HERE = /Firefox\//.test(navigator.userAgent) ? "firefox" : "chromium";
 let extWatch = 0, extAsked = false, extDone = false;
 const postBrowser = (browser, files = true) => ask("/api/browser", { browser, files });   // files: put the extension on the computer
@@ -1332,7 +1332,7 @@ function paintRecap() {
     text(label, sx + 40, sy + 52, 28, ink2, 400); text(word, sx + 40, sy + 100, 42, ink, 500, "left", w - 80); text(more, sx + 40, sy + 140, 28, ink2, 400, "left", w - 80);
   });
   petals(M + 22, foot + 14, .24, main, 1);
-  text("Petaltime", M + 60, foot + 24, 30, ink); text("fugaiii.github.io/petaltime", W - M, foot + 24, 28, ink2, 400, "right");
+  text("Petaltime", M + 60, foot + 24, 30, ink); text("krumvy.github.io/petaltime", W - M, foot + 24, 28, ink2, 400, "right");
 }
 $("rcShare").addEventListener("click", async () => {
   $("shareSaid").textContent = "";

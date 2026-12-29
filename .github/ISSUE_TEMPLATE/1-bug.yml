@@ -8,7 +8,7 @@ body:
         Thanks for helping! Short answers are fine. Write in English, Ukrainian, Polish or Russian, whichever is easiest. Можна писати українською. Można pisać po polsku. Можно писать по-русски.
 
         **This page is public.** Please don't include anything private, also not in screenshots.
-        Found a security problem? Please [report it privately](https://github.com/fugaiii/petaltime/security/policy) instead.
+        Found a security problem? Please [report it privately](https://github.com/krumvy/petaltime/security/policy) instead.
   - type: textarea
     id: what
     attributes:

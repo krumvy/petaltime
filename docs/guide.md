@@ -66,7 +66,7 @@ How well tested: KDE Plasma 6 (Wayland) is used every day. Windows, X11 (Openbox
 on every change, and the installer is tested on Debian, Ubuntu, Fedora, Arch and openSUSE. GNOME 51 (Fedora 45) was
 tried in a virtual machine, including switching between workspaces. Plasma 5, Hyprland and niri support is written to
 their documentation but hasn't been tried on a real machine yet. If something doesn't
-work there, please [open an issue](https://github.com/fugaiii/petaltime/issues) with the output of `petaltime status`.
+work there, please [open an issue](https://github.com/krumvy/petaltime/issues) with the output of `petaltime status`.
 
 Linux distributions: anything with **apt** (Debian, Ubuntu, Mint, Pop!_OS), **dnf** (Fedora), **pacman** (Arch, Manjaro, EndeavourOS),
 **zypper** (openSUSE), **xbps** (Void) or **apk** (Alpine). The installer is tested on Debian, Ubuntu, Fedora, Arch and openSUSE,
@@ -107,7 +107,7 @@ The first time, a small terminal window also opens and asks **which browser you 
 [browser extension](../README.md#add-the-browser-extension) ready (it counts websites with sound). Closed it, or it didn't open?
 Type `petaltime browser`.
 
-> **Just want the file?** Every [release](https://github.com/fugaiii/petaltime/releases/latest) also has the
+> **Just want the file?** Every [release](https://github.com/krumvy/petaltime/releases/latest) also has the
 > packages ([which one?](../README.md#which-file-do-i-need)). Open it with your software centre, or go to the folder it's in and
 > type `sudo apt install ./petaltime_v*.deb` (Fedora: `sudo dnf install ./petaltime_v*.rpm`, Alpine:
 > `doas apk add --allow-untrusted ./petaltime_v*.apk`). Installed that way it
@@ -165,7 +165,7 @@ How to add it is in the [README](../README.md#add-the-browser-extension).
 > (127.0.0.1). Nothing is sent to the developer or anyone else.
 
 **If that doesn't work,** add the file yourself: `petaltime browser firefox` (Linux) puts **`petaltime-firefox.xpi`** in your
-Downloads folder, or download it from the [Releases page](https://github.com/fugaiii/petaltime/releases/latest) (under
+Downloads folder, or download it from the [Releases page](https://github.com/krumvy/petaltime/releases/latest) (under
 **Assets**; right-click → **Save Link As…**). Then type **`about:addons`** in the address bar, click the **⚙ gear** →
 **Install Add-on From File…** and pick it. You can delete the file afterwards.
 

@@ -1,7 +1,7 @@
 # What's new
 
 Every version, newest first. The part for each version is also shown at the top of its
-[release page](https://github.com/fugaiii/petaltime/releases).
+[release page](https://github.com/krumvy/petaltime/releases).
 
 ## 4.2.3
 
@@ -132,7 +132,7 @@ Your data, colours and settings stay as they are. The terminal view hasn't chang
   wizards, the Windows taskbar and Start menu and the sound system are left out, on Windows and on every Linux desktop.
   Time with them in front still counts in your total. Apps you really use stay listed: file managers, terminals,
   image viewers, System Settings, System Monitor, Task Manager...
-  The full list is [`src/system-apps.conf`](https://github.com/fugaiii/petaltime/blob/main/src/system-apps.conf).
+  The full list is [`src/system-apps.conf`](https://github.com/krumvy/petaltime/blob/main/src/system-apps.conf).
   Missing something? Please open an issue.
 - **Your earlier days are tidied too:** entries like these are taken out of your history once.
 - **Notification sounds no longer count** as time in an app (Linux), and neither does sound that an equalizer or

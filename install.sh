@@ -45,7 +45,7 @@ ask()  {   # (no terminal to ask on: that's a no)
 
 # ------------------------------------------------------------------ can Petaltime run here?
 # (Plain bash 3 until the system is known: macOS still ships it.)
-RELEASES="https://github.com/fugaiii/petaltime/releases"
+RELEASES="https://github.com/krumvy/petaltime/releases"
 case "$(uname -s)" in
     Linux) ;;
     Darwin) die "Petaltime runs on Linux and Windows, not on macOS (there's no Mac version yet). macOS has its own Screen Time in System Settings." ;;
@@ -252,11 +252,13 @@ if [[ -f $OLD_UNIT || -e $BIN/screentime || -d $XDATA/screentime || -f $XCONF/au
     rm -f "${old_dl:-$HOME/Downloads}/screentime-firefox.xpi" "$HOME/Downloads/screentime-firefox.xpi"   # (old installer's copy)
     ok "your tracked time and settings come along; the old 'screentime' command keeps working too"
 fi
-# The project moved to github.com/fugaiii/petaltime (the old address redirects, but use the new one).
+# The project moved to github.com/krumvy/petaltime (the old addresses redirect, but use the new one).
 if [[ -d $DIR/.git ]] && command -v git >/dev/null; then
     url=$(git -C "$DIR" remote get-url origin 2>/dev/null || true)
-    if [[ $url == *fugaiii/screentime* ]]; then
-        git -C "$DIR" remote set-url origin "${url/fugaiii\/screentime/fugaiii/petaltime}" || true
+    new=${url/fugaiii\/screentime/krumvy/petaltime}
+    new=${new/fugaiii\/petaltime/krumvy/petaltime}
+    if [[ $new != "$url" ]]; then
+        git -C "$DIR" remote set-url origin "$new" || true
     fi
 fi
 

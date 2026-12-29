@@ -6,9 +6,9 @@ version: ${VERSION}
 release: 1
 section: utils
 priority: optional
-maintainer: fugaiii <321936819+fugaiii@users.noreply.github.com>
-vendor: fugaiii
-homepage: https://github.com/fugaiii/petaltime
+maintainer: krumvy <321936819+krumvy@users.noreply.github.com>
+vendor: krumvy
+homepage: https://github.com/krumvy/petaltime
 license: GPL-3.0-only
 description: |-
   Screen-time tracker for Linux.

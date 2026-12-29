@@ -2,6 +2,6 @@
   "uuid": "screentime@fugaiii.github.io",
   "name": "Petaltime",
   "description": "Tells the local Petaltime app which window is focused, so it can count screen time per app. Nothing leaves your computer.",
-  "url": "https://github.com/fugaiii/petaltime",
+  "url": "https://github.com/krumvy/petaltime",
   "shell-version": ["40", "41", "42", "43", "44"]
 }

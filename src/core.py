@@ -26,8 +26,8 @@ import store
 import webext
 
 VERSION = "4.2.3"
-RELEASES_API = "https://api.github.com/repos/fugaiii/petaltime/releases/latest"
-LATEST_URL = "https://github.com/fugaiii/petaltime/releases/latest"   # always the newest release
+RELEASES_API = "https://api.github.com/repos/krumvy/petaltime/releases/latest"
+LATEST_URL = "https://github.com/krumvy/petaltime/releases/latest"   # always the newest release
 PORT = 7777
 TICK = 5            # seconds between samples
 MAX_TIME = 4102444800   # the year 2100 (unix seconds): later times in the command log are damage, not times

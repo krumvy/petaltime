@@ -225,7 +225,7 @@ jobs:
       - name: dnf (Fedora)
         run: |
           docker run --rm -v "$PWD/site:/site:ro" fedora:latest sh -euxc '
-            sed -e "s|https://fugaiii.github.io/petaltime|file:///site|" /site/petaltime.repo > /etc/yum.repos.d/petaltime.repo
+            sed -e "s|https://krumvy.github.io/petaltime|file:///site|" /site/petaltime.repo > /etc/yum.repos.d/petaltime.repo
             dnf install -y petaltime && petaltime --version'
       - name: apk (Alpine)
         run: |

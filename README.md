@@ -5,7 +5,7 @@ See the apps you actually use, the websites you listen to, and how long your ter
 </p>
 
 <p align="center">
-<a href="https://fugaiii.github.io/petaltime/"><b>Website</b></a> ·
+<a href="https://krumvy.github.io/petaltime/"><b>Website</b></a> ·
 <a href="#install"><b>Install</b></a> ·
 <a href="docs/guide.md">Guide</a> ·
 <a href="docs/options.md">All options</a> ·
@@ -66,7 +66,7 @@ Works on **Windows 10 and 11**, and on **Linux** with KDE Plasma, GNOME, Sway, H
 
 ### Install on Windows
 
-1. On the [**Releases page**](https://github.com/fugaiii/petaltime/releases/latest), under **Assets**, download
+1. On the [**Releases page**](https://github.com/krumvy/petaltime/releases/latest), under **Assets**, download
    **`Petaltime-…-windows-x64.exe`** (not "Source code").
 2. Double-click it. If Windows says **"Windows protected your PC"**, click **More info → Run anyway**: the app isn't
    signed with a paid certificate.
@@ -80,8 +80,8 @@ For Linux. Petaltime then updates together with the rest of your system. Copy th
 **Debian, Ubuntu, Linux Mint, Pop!_OS** (no `curl`? `sudo apt install curl` first):
 
 ```bash
-curl -fsSL https://fugaiii.github.io/petaltime/petaltime.gpg | sudo tee /usr/share/keyrings/petaltime.gpg >/dev/null
-echo "deb [signed-by=/usr/share/keyrings/petaltime.gpg] https://fugaiii.github.io/petaltime/deb stable main" | sudo tee /etc/apt/sources.list.d/petaltime.list
+curl -fsSL https://krumvy.github.io/petaltime/petaltime.gpg | sudo tee /usr/share/keyrings/petaltime.gpg >/dev/null
+echo "deb [signed-by=/usr/share/keyrings/petaltime.gpg] https://krumvy.github.io/petaltime/deb stable main" | sudo tee /etc/apt/sources.list.d/petaltime.list
 sudo apt update && sudo apt install petaltime
 ```
 
@@ -89,7 +89,7 @@ sudo apt update && sudo apt install petaltime
 <summary><b>Fedora</b></summary>
 
 ```bash
-sudo curl -fsSL -o /etc/yum.repos.d/petaltime.repo https://fugaiii.github.io/petaltime/petaltime.repo
+sudo curl -fsSL -o /etc/yum.repos.d/petaltime.repo https://krumvy.github.io/petaltime/petaltime.repo
 sudo dnf install petaltime
 ```
 </details>
@@ -98,7 +98,7 @@ sudo dnf install petaltime
 <summary><b>openSUSE</b></summary>
 
 ```bash
-sudo zypper addrepo https://fugaiii.github.io/petaltime/petaltime.repo
+sudo zypper addrepo https://krumvy.github.io/petaltime/petaltime.repo
 sudo zypper install petaltime
 ```
 </details>
@@ -109,8 +109,8 @@ sudo zypper install petaltime
 Use `sudo` instead of `doas` if that's what you have.
 
 ```bash
-doas wget -O /etc/apk/keys/petaltime.rsa.pub https://fugaiii.github.io/petaltime/petaltime.rsa.pub
-echo https://fugaiii.github.io/petaltime/alpine | doas tee -a /etc/apk/repositories
+doas wget -O /etc/apk/keys/petaltime.rsa.pub https://krumvy.github.io/petaltime/petaltime.rsa.pub
+echo https://krumvy.github.io/petaltime/alpine | doas tee -a /etc/apk/repositories
 doas apk add petaltime
 ```
 </details>
@@ -122,7 +122,7 @@ If it asks whether to trust the key, say yes: it's Petaltime's own.
 For Arch and every other Linux distribution. The installer explains each step and asks before using `sudo`.
 
 ```bash
-git clone https://github.com/fugaiii/petaltime.git ~/.local/share/petaltime-app
+git clone https://github.com/krumvy/petaltime.git ~/.local/share/petaltime-app
 cd ~/.local/share/petaltime-app
 ./install.sh
 ```
@@ -168,7 +168,7 @@ Everything else is under [All options](docs/options.md).
 
 ## Which file do I need?
 
-All downloads are on the [**Releases page**](https://github.com/fugaiii/petaltime/releases/latest), under **Assets**, in this
+All downloads are on the [**Releases page**](https://github.com/krumvy/petaltime/releases/latest), under **Assets**, in this
 order. On Linux you don't need any of them if you [install with a package source](#install-with-a-package).
 
 | File | What it's for |
@@ -187,10 +187,10 @@ You never need "Source code": GitHub adds that by itself.
 
 ## Help and license
 
-Found a bug or have an idea? [Open an issue](https://github.com/fugaiii/petaltime/issues/new/choose).
-Just a question? [Ask in Discussions](https://github.com/fugaiii/petaltime/discussions/categories/q-a).
+Found a bug or have an idea? [Open an issue](https://github.com/krumvy/petaltime/issues/new/choose).
+Just a question? [Ask in Discussions](https://github.com/krumvy/petaltime/discussions/categories/q-a).
 A security problem? [Tell me privately](SECURITY.md). Want to work on the code? See [For developers](docs/developers.md).
 
 Petaltime is free software under the [GPL-3.0](LICENSE): use it, change it and share it, as long as shared versions stay open source.
 
-Made by fugaiii with Claude Code.
+Made by krumvy with Claude Code.

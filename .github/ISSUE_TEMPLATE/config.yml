@@ -1,8 +1,8 @@
 blank_issues_enabled: true
 contact_links:
   - name: Ask a question
-    url: https://github.com/fugaiii/petaltime/discussions/categories/q-a
+    url: https://github.com/krumvy/petaltime/discussions/categories/q-a
     about: Not sure how something works? Ask in Discussions.
   - name: Troubleshooting
-    url: https://github.com/fugaiii/petaltime/blob/main/docs/guide.md#troubleshooting
+    url: https://github.com/krumvy/petaltime/blob/main/docs/guide.md#troubleshooting
     about: Quick fixes for common problems.

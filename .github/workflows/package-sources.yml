@@ -1,5 +1,5 @@
 name: Package sources
-# The apt, dnf/zypper and apk sources at https://fugaiii.github.io/petaltime/, made from the
+# The apt, dnf/zypper and apk sources at https://krumvy.github.io/petaltime/, made from the
 # packages of the newest release. Runs after each release; can also be started by hand
 # (Actions → Package sources → Run workflow).
 on:

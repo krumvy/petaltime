@@ -514,7 +514,7 @@ class TrackerTests(unittest.TestCase):
         self.assertEqual(store.clean_text("echo 👩\u200d💻\u0000"), "echo 👩\u200d💻")
 
     def test_update_check(self):
-        rel = {"tag_name": "v2.10.0", "html_url": "https://github.com/fugaiii/petaltime/releases/tag/v2.10.0"}
+        rel = {"tag_name": "v2.10.0", "html_url": "https://github.com/krumvy/petaltime/releases/tag/v2.10.0"}
         # Always the newest release's page, so an old notice never leads to a version in between.
         self.assertEqual(core.newer_release(rel, "2.9.9"),
                          {"version": "2.10.0", "url": core.LATEST_URL, "current": "2.9.9"})
@@ -1051,10 +1051,10 @@ class PackageTests(unittest.TestCase):
         for _ in range(2):   # (running it again changes nothing)
             subprocess.run(["bash", os.path.join(root, "packaging", "release-names.sh"), folder, "3.4.10"],
                            check=True, stdout=subprocess.DEVNULL)
-            self.assertEqual(sorted(os.listdir(folder)), [f"petaltime_v3-4-10-by-fugaiii.{arch}.{kind}"
+            self.assertEqual(sorted(os.listdir(folder)), [f"petaltime_v3-4-10-by-krumvy.{arch}.{kind}"
                                                           for arch in ("amd64", "arm64", "i386") for kind in ("apk", "deb", "rpm")
                                                           if (arch, kind) != ("i386", "rpm")])
-        self.assertEqual({n.split(".")[0] for n in os.listdir(folder)}, {"petaltime_v3-4-10-by-fugaiii"})
+        self.assertEqual({n.split(".")[0] for n in os.listdir(folder)}, {"petaltime_v3-4-10-by-krumvy"})
 
     def test_version_on_disk_notices_upgrades_and_removal(self):
         self.assertEqual(core.version_on_disk(self.make_app(version=core.VERSION)), core.VERSION)
@@ -2052,7 +2052,7 @@ class ServerTests(unittest.TestCase):
     def test_dashboard_and_summary(self):
         code, body = self.req("/")
         self.assertEqual(code, 200)
-        self.assertIn(b'<h1><a href="https://github.com/fugaiii/petaltime"', body)   # (the name is a button to GitHub)
+        self.assertIn(b'<h1><a href="https://github.com/krumvy/petaltime"', body)   # (the name is a button to GitHub)
         code, body = self.req("/api/summary?range=week")
         self.assertEqual(json.loads(body)["range"], "week")
 
@@ -2067,7 +2067,7 @@ class ServerTests(unittest.TestCase):
         for period in recap.PERIODS:
             self.assertIn(f'data-p="{period}"', page)
         for url in re.findall(r'(?:src|href)="(http[^"]+)"|url\((http[^)]+)\)', page):    # (nothing is loaded from the internet)
-            self.assertTrue("".join(url).startswith("https://github.com/fugaiii/petaltime"), url)
+            self.assertTrue("".join(url).startswith("https://github.com/krumvy/petaltime"), url)
 
     def test_recaps_over_the_web(self):
         out = json.loads(self.req("/api/recaps?period=week")[1])

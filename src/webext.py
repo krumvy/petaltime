@@ -11,7 +11,7 @@ import store
 
 ID = "screentime@fugaiii.github.io"     # in Firefox-type browsers (Chrome-type ones make up an id from the folder)
 XPI = "petaltime-firefox.xpi"
-HELP = "https://github.com/fugaiii/petaltime#add-the-browser-extension"
+HELP = "https://github.com/krumvy/petaltime#add-the-browser-extension"
 WINDOWS = os.name == "nt"
 HOME = os.path.expanduser("~")
 
@@ -39,7 +39,8 @@ else:
 def is_ours(folder):
     try:
         with open(os.path.join(folder, "manifest.json"), encoding="utf-8") as f:
-            return "github.com/fugaiii/" in json.load(f).get("homepage_url", "")
+            home = json.load(f).get("homepage_url", "")
+        return "github.com/krumvy/" in home or "github.com/fugaiii/" in home   # (the old address, in copies added before the move)
     except (OSError, ValueError, AttributeError):
         return False
 

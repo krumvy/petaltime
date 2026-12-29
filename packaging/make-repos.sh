@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
 # Builds the apt, dnf/zypper and apk repositories that GitHub Pages serves at
-# https://fugaiii.github.io/petaltime/, from the packages in one folder:
+# https://krumvy.github.io/petaltime/, from the packages in one folder:
 #   packaging/make-repos.sh PACKAGES_DIR SITE_DIR
 # Needs apt-ftparchive (apt-utils), createrepo_c, docker (for Alpine's index), the GPG signing
 # key in gpg's keyring (GPG_KEY_ID) and the Alpine signing key in a file (APK_KEY_FILE).
@@ -35,7 +35,7 @@ with open(sys.argv[1], "rb") as f:
     digest = hashlib.sha256(f.read()).hexdigest()
 print(json.dumps({"addons": {gecko["id"]: {"updates": [{
     "version": manifest["version"],
-    "update_link": "https://fugaiii.github.io/petaltime/petaltime-firefox.xpi",
+    "update_link": "https://krumvy.github.io/petaltime/petaltime-firefox.xpi",
     "update_hash": "sha256:" + digest,
     "applications": {"gecko": {"strict_min_version": gecko["strict_min_version"]}}}]}}}, indent=2))
 EOF
