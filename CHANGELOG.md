@@ -3,6 +3,17 @@
 Every version, newest first. The part for each version is also shown at the top of its
 [release page](https://github.com/krumvy/petaltime/releases).
 
+## 4.2.4
+
+Petaltime has a new address, because I'm called krumvy now (I was fugaiii). Your history and settings stay as they are.
+
+- **Firefox, Zen and similar browsers: please add the extension once more.** Open
+  [this link](https://krumvy.github.io/petaltime/petaltime-firefox.xpi) in that browser and click **Add**. The old one
+  looks for updates at the old address, so it can't update itself anymore.
+- **Linux, installed with a package:** if updating gives an error, change the address of the package source.
+  [One line does it](https://github.com/krumvy/petaltime#install-with-a-package).
+- The links in the app, the update check and the picture of a recap use the new address.
+
 ## 4.2.3
 
 - **Fixed:** when the disk was already full as Petaltime started, it didn't start at all (Linux kept trying in the

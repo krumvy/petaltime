@@ -25,7 +25,7 @@ import recap
 import store
 import webext
 
-VERSION = "4.2.3"
+VERSION = "4.2.4"
 RELEASES_API = "https://api.github.com/repos/krumvy/petaltime/releases/latest"
 LATEST_URL = "https://github.com/krumvy/petaltime/releases/latest"   # always the newest release
 PORT = 7777
