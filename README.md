@@ -117,6 +117,20 @@ doas apk add petaltime
 
 If it asks whether to trust the key, say yes: it's Petaltime's own.
 
+<details>
+<summary><b>Installed it before, and now updating gives an error?</b></summary>
+
+Petaltime's address changed from `fugaiii.github.io` to `krumvy.github.io`. Copy the line for your system into a terminal,
+then update as usual. Your history and settings stay as they are.
+
+| System | Command |
+|---|---|
+| Debian, Ubuntu, Mint | `sudo sed -i 's/fugaiii/krumvy/g' /etc/apt/sources.list.d/petaltime.list` |
+| Fedora | `sudo sed -i 's/fugaiii/krumvy/g' /etc/yum.repos.d/petaltime.repo` |
+| openSUSE | `sudo sed -i 's/fugaiii/krumvy/g' /etc/zypp/repos.d/petaltime.repo` |
+| Alpine | `doas sed -i 's/fugaiii/krumvy/g' /etc/apk/repositories` |
+</details>
+
 ### Install with git
 
 For Arch and every other Linux distribution. The installer explains each step and asks before using `sudo`.
